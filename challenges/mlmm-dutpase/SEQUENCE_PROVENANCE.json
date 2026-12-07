@@ -1,0 +1,19 @@
+[
+  {
+    "case": "01_DUTPASE",
+    "pdb": "2PY4",
+    "entity": "1",
+    "source_length": 174,
+    "target_length": 154,
+    "trim_entity_positions": [
+      21,
+      174
+    ],
+    "canonical_reversions": [],
+    "uniprot": [
+      "P9WNS5"
+    ],
+    "source_sha256": "0fd4b2cf25635a5d2f84b0ed7bf1ae3eba63a5cdf9ebca2fa9b751f66a5b8a23",
+    "target_sha256": "1853ceb50c8425a5b50ec3165138af30611a0135550b02f446702caa2c359309"
+  }
+]

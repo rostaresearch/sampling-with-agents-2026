@@ -1,0 +1,12 @@
+*.pdf binary
+*.png binary
+*.npz binary
+*.tgz binary
+*.json text eol=lf
+*.csv text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.fasta text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

@@ -1,0 +1,55 @@
+{
+  "prepared": "2026-12-07",
+  "owner": "Edina Rosta",
+  "reference_publication": "https://doi.org/10.1021/cs502087f",
+  "source": "Original WT/HA/armless Gaussian-input archives sent by the calculation author on 31 August 2013; original email and manuscript correspondence excluded from the repository.",
+  "archives": [
+    {
+      "case": "WT",
+      "file": "sources/wt.tgz",
+      "bytes": 2032512,
+      "sha256": "b01216889584316be738f05f9fffd51da191a3de8c0fbc9810cb31d338790a7b"
+    },
+    {
+      "case": "H145A",
+      "file": "sources/ha.tgz",
+      "bytes": 2349697,
+      "sha256": "361614647eb524beeda131aab4242f7b34efc1eae5f0356315d51aa408c98f1d"
+    },
+    {
+      "case": "T138Stop",
+      "file": "sources/armless.tgz",
+      "bytes": 2377257,
+      "sha256": "5a919716eb67d7032d43d5ad03afdf2e8821454f9f72a2c2b78d11b2e0da9a33"
+    }
+  ],
+  "configurations": 71,
+  "model_configuration_pairs": 213,
+  "new_configurations": 47,
+  "WT_reuse": "24 configurations per checkpoint reused only after exact source-byte, element, QM-coordinate and MM-coordinate/charge comparisons.",
+  "new_execution": {
+    "system": "JURECA-DC",
+    "job_id": "15970082",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed_seconds": 106,
+    "allocated_GPUs": 4,
+    "billed_core_hours": 3.7688888888888887
+  },
+  "environment": {
+    "Python": "3.12.3",
+    "Torch": "2.10.0+cu128",
+    "MACE": "0.3.17",
+    "graph_longrange": "0.4.4",
+    "ASE": "3.29.0",
+    "dtype": "float64"
+  },
+  "energy_scope": "Embedded POLAR electronic energy and gas controls; no native classical MM remainder, matched pointwise DFT outputs, path optimisation, MD or fitting.",
+  "force_scope": "Precomputed reference energy files here omit the raw independent QM forces; the runner can write them for a repeated calculation. They are not full projected QM/MM forces.",
+  "scientific_review": "Prepared for Edina Rosta and table participants to review; profile maxima are not labelled activation barriers.",
+  "sharing": {
+    "participant_access": "approved by owner for this private workshop repository",
+    "external_AI": "restricted to tool/account settings approved for contributed material",
+    "public_release": "not authorised by this upload"
+  }
+}

@@ -34,6 +34,7 @@ The command checks the manifest structure, available local paths and a tiny synt
 - [Challenge template](challenges/_template/README.md)
 - [Existing benchmark candidates](resources/README.md)
 - [Runnable examples and pending inputs](challenges/README.md)
+- [ML examples: Claisen free-energy challenge](challenges/mlmm-claisen/README.md) and [dUTPase fixed-path comparisons](challenges/mlmm-dutpase/README.md)
 - [Technical access check](challenges/access-check/README.md)
 - [Instructions for agents](AGENTS.md)
 

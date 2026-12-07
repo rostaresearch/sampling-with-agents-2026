@@ -1,0 +1,33 @@
+{
+  "method": "mace-polar-m",
+  "device": "cuda",
+  "GPU": "NVIDIA A100-SXM4-40GB",
+  "checkpoint_sha256": "fab8b8713c832f31a2a853aaa22fd638be8a369cbf5095e6b3e982a18d10e93a",
+  "scope": "PolarMACE response + QM/MM electrostatic cross energy. MM-MM, classical boundary terms and QM-MM LJ are NOT in this adapter; native CHARMM remainder must be added separately.",
+  "MM_source_representation": "Exact point monopoles coupled to checkpoint Gaussian QM multipoles and receive functions; zero external Gaussian width. Aperiodic, all native 7725 MM charges retained.",
+  "native_gas_eV": -105127.96809726067,
+  "zero_MM_eV": -105127.96809726067,
+  "embedded_eV": -105134.40769879177,
+  "zero_MM_limit_error_eV": 0.0,
+  "translation_energy_error_eV": 1.4551915228366852e-11,
+  "QM_FD_force_error_eV_per_A": 2.1307502739986717e-07,
+  "MM_FD_force_error_eV_per_A": 5.057962076948641e-08,
+  "force_balance_eV_per_A": [
+    1.5699941346980495e-13,
+    -1.9856338795420925e-13,
+    3.3328548254552004e-13
+  ],
+  "checked_QM_component": [
+    92,
+    0
+  ],
+  "checked_MM_component": [
+    5880,
+    1
+  ],
+  "seconds": 2.1302649974823,
+  "energy_shift_kcal_mol": -148.50073911787908,
+  "density_response_L2": 0.12465991537440588,
+  "total_QM_charge_e": 3.157196726277789e-16,
+  "numerical_checks_pass": true
+}

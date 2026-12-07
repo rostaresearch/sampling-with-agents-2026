@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "model": "MACE-POLAR-1-M",
+  "dataset": "WT",
+  "point": 0,
+  "device": "CPU",
+  "energy_differences_from_cached_GPU_kcal_mol": {
+    "ML_gas_kcal_mol": -4.656612873077393e-10,
+    "ML_embedded_electronic_kcal_mol": 4.656612873077393e-10
+  },
+  "evaluation_seconds_excluding_setup": 42.83981275558472,
+  "scope": "Fresh energy evaluation with the repository runner and distributed inputs; not full-MM force validation"
+}
