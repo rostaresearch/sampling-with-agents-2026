@@ -1,0 +1,19 @@
+Remark line goes here
+MASS
+
+BOND
+OH-S   315.04   1.691       from gaff2 oh-ss
+
+ANGLE
+CT-S -OH  117.44      100.15    from gaff2 c3-ss-oh
+HO-OH-S    63.28      107.13    from gaff2 ho-oh-ss
+
+DIHE
+HO-OH-S -CT   1    2.160         0.000           2.000      from gaff2 ho-oh-ss-c3
+
+IMPROPER
+
+NONBON
+
+
+
