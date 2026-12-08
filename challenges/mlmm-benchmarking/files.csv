@@ -1,0 +1,3 @@
+path_or_url,description,source_owner,version,participant_sharing,external_ai_use,public_release,status,notes
+challenges/access-check/input.json,Synthetic connectivity fixture,Workshop organisers,2026-12-08,approved,approved,approved,ready,Connectivity check only.
+challenges/mlmm-benchmarking/P65870.fasta,PTPS/QueD amino acid sequence from E. coli K-12,UniProt,P65870 sequence version 1,approved,restricted,approved,ready,Public source sequence. Follow workshop sharing guidance for external services.
