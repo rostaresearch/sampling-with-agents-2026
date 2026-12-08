@@ -1,0 +1,12 @@
+path_or_url,description,source_owner,version,participant_sharing,external_ai_use,public_release,status,notes
+challenges/cb7-affinity/experimental.csv,Experimental CB7 affinity references,Mobley and Gilson and Moghaddam and co-workers,2026-12-08,approved,pending,pending,ready,Includes measurement conditions and links to the source tables.
+challenges/cb7-affinity/fetch_inputs.py,Fetch pinned public AMBER starting inputs,Workshop organisers,2026-12-08,approved,pending,pending,ready,Original topology and coordinate files are fetched from their source repositories.
+challenges/cb7-affinity/reference/sources.json,Source pins and SHA-256 for each original input,MobleyLab and OpenMMTools,2026-12-08,approved,pending,pending,ready,Includes links to upstream locations.
+challenges/cb7-affinity/reference/cb7_bound_restarts_20261208.tgz,Four solvated bound states and preparation checks,Workshop organisers,2026-12-08,approved,pending,pending,ready,Unbiased 50 ps NPT preparation and locally checked bound restarts only.
+challenges/cb7-affinity/reference/cb7_kombi_traces_20261208.tgz,KOMBI scalar traces and bias updates,Workshop organisers,2026-12-08,approved,pending,pending,ready,Full trajectory files retained by organisers.
+challenges/cb7-affinity/reference/kombi_summary_20261208.csv,Comparison of confirmed escape outcomes,Workshop organisers,2026-12-08,approved,pending,pending,ready,Biased runs only and not affinity estimates.
+challenges/cb7-affinity/run_md.py,Solvated OpenMM NPT and umbrella runner,Workshop organisers,2026-12-08,approved,pending,pending,ready,Input systems retain the original AMBER parameters.
+challenges/cb7-affinity/run_kombi.py,Portal and radial KOMBI runner,Workshop organisers,2026-12-08,approved,pending,pending,ready,Uses the pinned RKHS-DHAM and MFPT core.
+challenges/cb7-affinity/analyse_affinity.py,Standard-state radial MBAR analysis,Workshop organisers,2026-12-08,approved,pending,pending,ready,Validated against a synthetic example only.
+challenges/cb7-affinity/summarize_kombi.py,Checks the run trace and DCD records,Workshop organisers,2026-12-08,approved,pending,pending,ready,Requires the full locally generated trajectory or organiser archive.
+challenges/cb7-affinity/method_sources/kombi_7451e125/rkhs_dham_1d.py,Pinned KOMBI core,RKHS-DHAM workshop source,7451e125d2a3e72b660664d2829c4274f81be0ee,approved,pending,pending,ready,Original licence is included alongside the source.

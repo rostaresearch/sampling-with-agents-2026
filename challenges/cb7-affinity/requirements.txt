@@ -1,0 +1,3 @@
+openmm==8.4.0
+numpy>=1.26,<3
+pymbar==4.0.3
