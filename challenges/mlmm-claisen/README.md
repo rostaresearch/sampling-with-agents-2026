@@ -14,4 +14,4 @@ Clone https://github.com/ifflab/sampling-workshop and follow its README.
 
 HPC or GPU access helps but is optional. Everything committed there is public.
 
-Reference PMFs: [gas](reference/pmf_gas.dat) and [water](reference/pmf_water.dat), ξ in Å and free energy in kcal/mol. The barriers are 24.5 kcal/mol (gas) and 20.2 kcal/mol (water); the agents' barriers are compared with them after the run. Each model or harness appears once at the table, so the GitHub trace shows how agents worked, not a ranking of models. A missing PMF at the end is still a result: the trace records where the work stalled.
+Reference PMFs: [gas](reference/pmf_gas.dat) and [water](reference/pmf_water.dat), ξ in Å and free energy in kcal/mol. The barriers are 24.5 kcal/mol (gas) and 19.9 kcal/mol (water); the agents' barriers are compared with them after the run. Each model or harness appears once at the table, so the GitHub trace shows how agents worked, not a ranking of models. A missing PMF at the end is still a result: the trace records where the work stalled.

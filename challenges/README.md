@@ -15,6 +15,7 @@ These are proposed examples, not confirmed table assignments. Read the challenge
 | [Four-state kinetics](toy-kinetics/README.md) | Offline NumPy exercise and tests | Quick fallback for committors and passage times |
 | [ML/MM by agents](mlmm-claisen/README.md) | Link to the public challenge repository and reference PMFs; no inputs by design | Agents coordinate to go from nothing to an ML/MM PMF for the Claisen rearrangement |
 | [dUTPase ML mutation benchmark](mlmm-dutpase/README.md) | 71 original QM/MM-field path inputs, POLAR S/M and gas-control predictions, plots and runnable scripts | Offline analysis first; optional fresh ML scoring on identical geometries. Electronic profiles are distinct from full QM/MM barriers. |
+| [ML potentials and QM/MM benchmarking](mlmm-benchmarking/README.md) | Fixed-geometry comparison brief and optional PTPS/QueD sequence exercise | Use the synthetic input for the access check. Record any templates used for the near-attack conformation exercise. |
 | [Other candidates](../resources/README.md) | Original links and ideas | Ask leads for runnable inputs and validation before adding |
 
 Install `requirements.txt` into an isolated Python environment for the scientific examples. The [technical access check](access-check/README.md) needs only the standard library.

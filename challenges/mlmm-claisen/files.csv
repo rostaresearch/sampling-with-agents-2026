@@ -1,4 +1,4 @@
 path_or_url,description,source_owner,version,participant_sharing,external_ai_use,public_release,status,notes
 https://github.com/ifflab/sampling-workshop,Challenge repository: README and all shared work,Kirill Zinovjev,2026-12-06,approved,approved,approved,ready,Public. Participants join as collaborators through the table lead.
 challenges/mlmm-claisen/reference/pmf_gas.dat,Reference r2SCAN-3c PMF in the gas phase (xi in A; F in kcal/mol),Kirill Zinovjev,2026-12-06,approved,approved,approved,ready,Umbrella sampling with WHAM.
-challenges/mlmm-claisen/reference/pmf_water.dat,Reference r2SCAN-3c/MM PMF in water (xi in A; F in kcal/mol),Kirill Zinovjev,2026-12-06,approved,approved,approved,ready,Umbrella sampling with replica exchange and WHAM.
+challenges/mlmm-claisen/reference/pmf_water.dat,Reference r2SCAN-3c/MM PMF in water (xi in A; F in kcal/mol),Kirill Zinovjev,2026-12-08,approved,approved,approved,ready,"Umbrella sampling with Hamiltonian replica exchange (116 windows, 5 ps each after 0.5 ps equilibration) and WHAM."
