@@ -1,6 +1,6 @@
 # ASM QM/MM string: ATP hydrolysis in the Zika virus NS3 helicase
 
-Preparation owner: Adrián García-Martínez (Universitat de València). Scientific lead/reviewer: Iñaki Tuñón (to confirm).
+Preparation owner: Adrián García-Martínez (Universitat de València). Scientific lead/reviewer: Iñaki Tuñón.
 
 All material lives in the public repository [adrian55garcia/ASM-tutorial-amber24](https://github.com/adrian55garcia/ASM-tutorial-amber24), pinned here at commit [`76e0f59`](https://github.com/adrian55garcia/ASM-tutorial-amber24/tree/76e0f5907a28b89113ff38ecbc2103e6b6821db2). It is a complete, worked Adaptive String Method (ASM) calculation with Amber 24: inputs, the full string output, the umbrella-sampling data of all 90 windows, the WHAM PMF and a step-by-step [tutorial](https://github.com/adrian55garcia/ASM-tutorial-amber24/blob/76e0f5907a28b89113ff38ecbc2103e6b6821db2/TUTORIAL.md). Nothing is copied into this repository (the checkout is ~0.8 GB).
 
@@ -78,4 +78,4 @@ Public repository; scripts MIT, data/figures/text CC BY 4.0. Participants may us
 - A. García-Martínez, J. J. Ruiz-Pernía, I. Tuñón. *J. Am. Chem. Soc.* **2026**, 148, 37154–37166. [doi:10.1021/jacs.6c11584](https://doi.org/10.1021/jacs.6c11584)
 - K. Zinovjev, I. Tuñón. *J. Phys. Chem. A* **2017**, 121, 9764–9772. [doi:10.1021/acs.jpca.7b10842](https://doi.org/10.1021/acs.jpca.7b10842)
 
-Next steps: confirm the scientific lead and table assignment.
+Next steps: agree the table assignment.
