@@ -1,0 +1,5 @@
+system,guest,temperature_k,delta_g_kcal_mol,reported_uncertainty_kcal_mol,experimental_medium,source
+cb7-2,Dopamine,298,-6.31,0.05,50 mM sodium acetate in D2O at reported pH 4.74,https://pmc.ncbi.nlm.nih.gov/articles/PMC5544526/
+cb7-8,p-Phenylenediamine,298,-8.60,0.06,50 mM sodium acetate in D2O at reported pH 4.74,https://pmc.ncbi.nlm.nih.gov/articles/PMC5544526/
+cb7-20,p-Xylylenediamine,298,-12.62,0.06,50 mM sodium acetate in D2O at reported pH 4.74,https://pmc.ncbi.nlm.nih.gov/articles/PMC5544526/
+cb7-b2,B2,298.15,-13.4,0.1,Water,https://pmc.ncbi.nlm.nih.gov/articles/PMC3065999/

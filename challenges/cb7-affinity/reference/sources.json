@@ -1,0 +1,42 @@
+{
+  "inputs/cb7-2/complex.prmtop": {
+    "source": "https://raw.githubusercontent.com/MobleyLab/benchmarksets/5233e0a1529b3c3ba9adf8c245de2b658e5fbf40/input_files/cb7-set2/prmtop-rst7/cb7-2.prmtop",
+    "bytes": 800915,
+    "sha256": "9621e5e1b02011a58e77b0c0f2e8cb8ca1b2fdf2315dd32909e7238cb400fceb"
+  },
+  "inputs/cb7-2/complex.rst7": {
+    "source": "https://raw.githubusercontent.com/MobleyLab/benchmarksets/5233e0a1529b3c3ba9adf8c245de2b658e5fbf40/input_files/cb7-set2/prmtop-rst7/cb7-2.rst7",
+    "bytes": 339625,
+    "sha256": "71857a0e5771d861f40fa7e8e1a127157a6c0f9c839581ea890cd7f80947eeb6"
+  },
+  "inputs/cb7-8/complex.prmtop": {
+    "source": "https://raw.githubusercontent.com/MobleyLab/benchmarksets/5233e0a1529b3c3ba9adf8c245de2b658e5fbf40/input_files/cb7-set2/prmtop-rst7/cb7-8.prmtop",
+    "bytes": 796045,
+    "sha256": "398467d7596662bd273d4fcd81828129d1398bd90dba67002ba5ef8a6c5f2f7e"
+  },
+  "inputs/cb7-8/complex.rst7": {
+    "source": "https://raw.githubusercontent.com/MobleyLab/benchmarksets/5233e0a1529b3c3ba9adf8c245de2b658e5fbf40/input_files/cb7-set2/prmtop-rst7/cb7-8.rst7",
+    "bytes": 339187,
+    "sha256": "db5ab3cd979fda7784cb7ff3f7a6d39aaf1bd764ec242682281b0d8a49e538ca"
+  },
+  "inputs/cb7-20/complex.prmtop": {
+    "source": "https://raw.githubusercontent.com/MobleyLab/benchmarksets/5233e0a1529b3c3ba9adf8c245de2b658e5fbf40/input_files/cb7-set2/prmtop-rst7/cb7-20.prmtop",
+    "bytes": 799177,
+    "sha256": "5f97461ad2303480b1f5433481656ab1fdfcff138c336d278031dae3611790d4"
+  },
+  "inputs/cb7-20/complex.rst7": {
+    "source": "https://raw.githubusercontent.com/MobleyLab/benchmarksets/5233e0a1529b3c3ba9adf8c245de2b658e5fbf40/input_files/cb7-set2/prmtop-rst7/cb7-20.rst7",
+    "bytes": 339771,
+    "sha256": "3308860f7096704d45664d37dac67e7cfdec4c87f68d52bfe1ebf55a79dcda9d"
+  },
+  "inputs/cb7-b2/complex.prmtop": {
+    "source": "https://raw.githubusercontent.com/choderalab/openmmtools/f6fe77ad09a1122ffe87e29e5b76a4c2761b5be2/openmmtools/data/cb7-b2/complex-explicit.prmtop",
+    "bytes": 777552,
+    "sha256": "343dc4bbb69ae9b7c842a9a0c9d6c2289ca6d32c9f9315f6423452a28055d799"
+  },
+  "inputs/cb7-b2/complex.rst7": {
+    "source": "https://raw.githubusercontent.com/choderalab/openmmtools/f6fe77ad09a1122ffe87e29e5b76a4c2761b5be2/openmmtools/data/cb7-b2/complex-explicit.inpcrd",
+    "bytes": 164006,
+    "sha256": "cbc943a0520db74e6aeb128d38bd4d98f4273a210df013d548f8ae280accd69d"
+  }
+}
